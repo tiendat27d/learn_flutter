@@ -19,14 +19,19 @@ import '../widget/app_text/app_text.dart';
 import '../widget/app_toast/app_toast.dart';
 
 Future<void> initFirebase() async {
-  if (Firebase.apps.isNotEmpty) {
-    log('Firebase already initialized: ${Firebase.app().name}');
-    return;
+  try {
+    if (Firebase.apps.isEmpty) {
+      final app = await Firebase.initializeApp(
+        options: DefaultFirebaseOptions.currentPlatform,
+      );
+      log('Firebase initialized: ${app.name}');
+    } else {
+      log('Firebase already initialized');
+    }
+  } catch (e, stackTrace) {
+    log('Firebase init error: $e');
+    log('$stackTrace');
   }
-  final app = await Firebase.initializeApp(
-    options: DefaultFirebaseOptions.currentPlatform,
-  );
-  log('Firebase initialized: ${app.name}');
 }
 
 Future<void> enableFirebaseAnalytics() async {

@@ -65,18 +65,7 @@ android {
 
     buildTypes {
         release {
-            if (hasReleaseKeystore) {
-                signingConfig signingConfigs.release
-            } else {
-                throw new GradleException(
-                    'Release keystore not found. Copy android/app/javalab.jks to this machine ' +
-                    'or create android/key.properties (see android/key.properties.example).'
-                )
-            }
-            proguardFiles(
-                getDefaultProguardFile('proguard-android-optimize.txt'),
-                'proguard-rules.pro',
-            )
+           
         }
     }
 }

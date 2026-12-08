@@ -25,7 +25,17 @@ class _LoginPageState extends State<LoginPage> {
   Future<void> _handleGoogleSignIn() async {
     try {
       final GoogleSignInAccount? account = await _googleSignIn.signIn();
+  
 
+    if (account == null) {
+      debugPrint('[LOGIN] User canceled login');
+      return;
+    }
+
+    debugPrint('[LOGIN] Google SUCCESS');
+    debugPrint('[LOGIN] Email: ${account.email}');
+    debugPrint('[LOGIN] Name: ${account.displayName}');
+    debugPrint('[LOGIN] Photo: ${account.photoUrl}');
       if (account != null) {
         debugPrint('User signed in: ${account.displayName}, ${account.email}');
         setState(() {

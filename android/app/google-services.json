@@ -1,56 +1,48 @@
 {
   "project_info": {
-    "project_number": "377464465984",
-    "project_id": "applea-e4729",
-    "storage_bucket": "applea-e4729.firebasestorage.app"
+    "project_number": "1007710599701",
+    "project_id": "learn-flutter-421b4",
+    "storage_bucket": "learn-flutter-421b4.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:377464465984:android:9a6fcb5facc47dfa5b0da5",
+        "mobilesdk_app_id": "1:1007710599701:android:21f8b80f1d85cf5318ec1c",
         "android_client_info": {
           "package_name": "com.example.learn_flutter"
         }
       },
       "oauth_client": [
         {
-          "client_id": "377464465984-r5s2gufksvouenmnienrahnuosk0gjpf.apps.googleusercontent.com",
+          "client_id": "1007710599701-4r3kpdod70lh9s1smq7prp9h8un7pjpb.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
             "package_name": "com.example.learn_flutter",
-            "certificate_hash": "4959966efce3568e4a9e6731dfb29274451fa4ec"
+            "certificate_hash": "236170ce40271a2bd8929cd6252f1d1908d30ef7"
           }
         },
         {
-          "client_id": "377464465984-rjdelt2sfffc9va32q129taouqd5jvro.apps.googleusercontent.com",
-          "client_type": 1,
-          "android_info": {
-            "package_name": "com.example.learn_flutter",
-            "certificate_hash": "fec3e4fe7bdbcea08bd874e7dcf722d784d05764"
-          }
-        },
-        {
-          "client_id": "377464465984-i59s6f6utmsaiebt77p5cvkloeh62mgv.apps.googleusercontent.com",
+          "client_id": "1007710599701-emrlbr3jfg38hrnibq23h8t4fq4cdagr.apps.googleusercontent.com",
           "client_type": 3
         }
       ],
       "api_key": [
         {
-          "current_key": "AIzaSyAdJRTN34EWL3jxr5ukmTeb-fNGIG1V710"
+          "current_key": "AIzaSyBihDcmP1VKkPJ91t_gV_1WjR_YsdujLxk"
         }
       ],
       "services": {
         "appinvite_service": {
           "other_platform_oauth_client": [
             {
-              "client_id": "377464465984-i59s6f6utmsaiebt77p5cvkloeh62mgv.apps.googleusercontent.com",
+              "client_id": "1007710599701-emrlbr3jfg38hrnibq23h8t4fq4cdagr.apps.googleusercontent.com",
               "client_type": 3
             },
             {
-              "client_id": "377464465984-j79945l5b94objm2fsc613uinroo2i48.apps.googleusercontent.com",
+              "client_id": "1007710599701-0t234abv1or5qmlpo9boe34s52l5fjvp.apps.googleusercontent.com",
               "client_type": 2,
               "ios_info": {
-                "bundle_id": "com.example.learnFlutter"
+                "bundle_id": "com.example.learnJava"
               }
             }
           ]
